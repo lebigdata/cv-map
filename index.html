@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emmanuel ASSE - Interactive CV</title>
+
+<style>
+body { margin:0; font-family: Arial, sans-serif; }
+.container { display:flex; height:100vh; }
+
+.left {
+    width:45%;
+    padding:25px;
+    background:#f4f6f9;
+    overflow-y:auto;
+}
+
+.left img {
+          width: 200px;             /* taille de l'image */
+      height: 200px;
+      border-radius: 150%;      /* image ronde */
+      object-fit: cover;       /* ajuste l'image dans le cercle */
+}
+
+.right {
+    width:55%;
+}
+
+iframe {
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+h1 { margin-bottom:5px; }
+h2 { margin-top:25px; color:#2c3e50; }
+
+.job {
+    background:white;
+    padding:15px;
+    margin-bottom:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+    border-left:5px solid #3498db;
+}
+
+.job:hover {
+    background:#eaf4ff;
+    transform:translateY(-2px);
+}
+
+.edu {
+    background:white;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:10px;
+    border-left:5px solid #2ecc71;
+    cursor:pointer;
+}
+
+.section-text {
+    font-size:14px;
+    color:#555;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LEFT SIDE -->
+<div class="left">
+<img src="pp_asse.png" alt="Ma photo">
+<h1>Emmanuel ASSE</h1>
+<p><b>GIS & Remote Sensing Specialist</b></p>
+<p class="section-text">
+Specialist in spatial analysis, remote sensing, and geospatial database management.
+</p>
+
+<h2>Experience</h2>
+
+<div class="job" onclick="zoomTo([5.52, -6.58], 10)">
+<b>SAN RUBBER</b><br>
+<small>Feb 2024 - Present</small><br>
+- Spatial analysis of plantations<br>
+- EUDR compliance & deforestation check<br>
+- Database auditing (Koltiva, PIC)<br>
+- Overlap detection with protected areas
+</div>
+
+<div class="job" onclick="zoomTo([5.36, -3.97], 16)">
+<b>Anstat (RGEE Project)</b><br>
+<small>Sept 2023 - Jan 2024</small><br>
+- Field data collection<br>
+- Road tracking & survey<br>
+- KML integration in tablets
+</div>
+
+<div class="job" onclick="zoomTo([5.33, -4.02], 16)">
+<b>IGN FI (SIGFU)</b><br>
+<small>May 2022 - June 2023</small><br>
+- Georeferencing maps<br>
+- Vectorization of urban plans<br>
+- Integration into land management GIS
+</div>
+
+<h2>Education</h2>
+
+<div class="edu" onclick="zoomTo([5.37, -3.97], 16)">
+<b>Master in Geomatics</b><br>
+Institut Universitaire d’Abidjan<br>
+2021 - 2022
+</div>
+
+<div class="edu" onclick="zoomTo([5.34, -3.99], 16)">
+<b>Bachelor in Geography</b><br>
+Université Félix Houphouët-Boigny<br>
+2019 - 2020
+</div>
+
+<div class="edu" onclick="zoomTo([6.99, -5.75], 16)">
+<b>Baccalauréat Série D</b><br>
+Lycée Moderne 2 de Bouaflé<br>
+2016 - 2017
+</div>
+
+<h2>Skills</h2>
+<p class="section-text">
+GIS • Remote Sensing • Spatial Analysis • Drone Mapping • Database Management • Web Mapping • Argis Pro
+</p>
+
+<h2>Languages</h2>
+<p class="section-text">
+French (Fluent) • English (Intermediate)
+</p>
+
+</div>
+
+<!-- RIGHT SIDE -->
+<div class="right">
+<iframe id="mapFrame" src="cv_emmanuel_map.html"></iframe>
+</div>
+
+</div>
+
+<script>
+function zoomTo(coords, zoom) {
+    document.getElementById('mapFrame').contentWindow.postMessage({
+        type: 'zoomTo',
+        coords: coords,
+        zoom: zoom
+    }, '*');
+}
+</script>
+
+</body>
+</html>

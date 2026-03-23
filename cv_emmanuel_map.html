@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0fdf21e87005ef69fa7fdfeb7ce9e56d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<h3 align="center" style="font-size:20px">
+<b>Emmanuel ASSE - GIS & Remote Sensing Specialist</b>
+</h3>
+    
+            <div class="folium-map" id="map_0fdf21e87005ef69fa7fdfeb7ce9e56d" ></div>
+    <script>
+window.addEventListener('message', function(event) {
+    if (event.data.type === 'zoomTo') {
+        var coords = event.data.coords;
+        var zoom = event.data.zoom;
+
+        // Trouver la carte folium
+        for (var key in window) {
+            if (window[key] instanceof L.Map) {
+                window[key].flyTo(coords, zoom);
+            }
+        }
+    }
+});
+</script>    
+</body>
+<script>
+    
+    
+            var map_0fdf21e87005ef69fa7fdfeb7ce9e56d = L.map(
+                "map_0fdf21e87005ef69fa7fdfeb7ce9e56d",
+                {
+                    center: [7.5, -5.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_66a65b3215a2c193a4978d92637673ee = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_66a65b3215a2c193a4978d92637673ee.addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var marker_0d7ff227c589ef49f4f9b0b381bdc432 = L.marker(
+                [5.52, -6.58],
+                {
+}
+            ).addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var icon_fcc05d1e36c1efdaf7d9c309f6050188 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_91c5993dd187897e6731587a5462ff9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2de1c9b6ac1038c0674f8f12cf019a75 = $(`<div id="html_2de1c9b6ac1038c0674f8f12cf019a75" style="width: 100.0%; height: 100.0%;">     <b>SAN RUBBER</b><br>     GIS Specialist (2024 - Present)<br><br>     ✔ Spatial analysis<br>     ✔ EUDR compliance<br>     ✔ Deforestation monitoring<br>     ✔ Database auditing     </div>`)[0];
+                popup_91c5993dd187897e6731587a5462ff9c.setContent(html_2de1c9b6ac1038c0674f8f12cf019a75);
+            
+        
+
+        marker_0d7ff227c589ef49f4f9b0b381bdc432.bindPopup(popup_91c5993dd187897e6731587a5462ff9c)
+        ;
+
+        
+    
+    
+            marker_0d7ff227c589ef49f4f9b0b381bdc432.bindTooltip(
+                `<div>
+                     SAN RUBBER
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0d7ff227c589ef49f4f9b0b381bdc432.setIcon(icon_fcc05d1e36c1efdaf7d9c309f6050188);
+            
+    
+            var marker_1742db828dbcbabb05cf25d1e7aa72f0 = L.marker(
+                [5.36, -3.97],
+                {
+}
+            ).addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var icon_bcf5df5727512317bee191016e90f2f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c51ff0fcc7b0ecec4416382a3156794e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab48b1786bdd513647bd60ef12c4975e = $(`<div id="html_ab48b1786bdd513647bd60ef12c4975e" style="width: 100.0%; height: 100.0%;">     <b>Anstat - RGEE & IAI Project</b><br>     Geomatician (2023 - 2024)<br><br>     ✔ Field data collection<br>     ✔ Road tracking<br>     ✔ KML integration     </div>`)[0];
+                popup_c51ff0fcc7b0ecec4416382a3156794e.setContent(html_ab48b1786bdd513647bd60ef12c4975e);
+            
+        
+
+        marker_1742db828dbcbabb05cf25d1e7aa72f0.bindPopup(popup_c51ff0fcc7b0ecec4416382a3156794e)
+        ;
+
+        
+    
+    
+            marker_1742db828dbcbabb05cf25d1e7aa72f0.bindTooltip(
+                `<div>
+                     Anstat
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1742db828dbcbabb05cf25d1e7aa72f0.setIcon(icon_bcf5df5727512317bee191016e90f2f6);
+            
+    
+            var marker_52183023c5b907e24d503b5c50df105d = L.marker(
+                [5.33, -4.02],
+                {
+}
+            ).addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var icon_8580fc7ed114c25faf35e4680bfa91a1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "briefcase",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ec7c64e6ddbefa14ccfee339e070bac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_411d14086d3759bfdc840457d293c13e = $(`<div id="html_411d14086d3759bfdc840457d293c13e" style="width: 100.0%; height: 100.0%;">     <b>IGN FI (SIGFU)</b><br>     Geomatician (2022 - 2023)<br><br>     ✔ Georeferencing<br>     ✔ Vectorization<br>     ✔ Land management GIS     </div>`)[0];
+                popup_6ec7c64e6ddbefa14ccfee339e070bac.setContent(html_411d14086d3759bfdc840457d293c13e);
+            
+        
+
+        marker_52183023c5b907e24d503b5c50df105d.bindPopup(popup_6ec7c64e6ddbefa14ccfee339e070bac)
+        ;
+
+        
+    
+    
+            marker_52183023c5b907e24d503b5c50df105d.bindTooltip(
+                `<div>
+                     IGN FI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_52183023c5b907e24d503b5c50df105d.setIcon(icon_8580fc7ed114c25faf35e4680bfa91a1);
+            
+    
+            var marker_127cabdbc3254cd91073ba424248e7d2 = L.marker(
+                [5.37, -3.97],
+                {
+}
+            ).addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var icon_b39e7764e5f56fd5921f8876490e9a6e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33ad2bb399e4da21538b6cc2ee25fbd0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_15fe79c432ca60c715de2098dbe11ce8 = $(`<div id="html_15fe79c432ca60c715de2098dbe11ce8" style="width: 100.0%; height: 100.0%;">     <b>Master in Geomatics</b><br>     Institut Universitaire d’Abidjan<br>     2021 - 2022     </div>`)[0];
+                popup_33ad2bb399e4da21538b6cc2ee25fbd0.setContent(html_15fe79c432ca60c715de2098dbe11ce8);
+            
+        
+
+        marker_127cabdbc3254cd91073ba424248e7d2.bindPopup(popup_33ad2bb399e4da21538b6cc2ee25fbd0)
+        ;
+
+        
+    
+    
+                marker_127cabdbc3254cd91073ba424248e7d2.setIcon(icon_b39e7764e5f56fd5921f8876490e9a6e);
+            
+    
+            var marker_446b420a11fac69988759ba0f20e2a6f = L.marker(
+                [5.34, -3.99],
+                {
+}
+            ).addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var icon_035f9b23134376849f99079a8d45726d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc4c3a84aeaf1550931e8d7155e46f56 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1fcf5c911076ff48b4fa2addb54348f4 = $(`<div id="html_1fcf5c911076ff48b4fa2addb54348f4" style="width: 100.0%; height: 100.0%;">     <b>Bachelor in Geography</b><br>     Université FHB<br>     2019 - 2020     </div>`)[0];
+                popup_cc4c3a84aeaf1550931e8d7155e46f56.setContent(html_1fcf5c911076ff48b4fa2addb54348f4);
+            
+        
+
+        marker_446b420a11fac69988759ba0f20e2a6f.bindPopup(popup_cc4c3a84aeaf1550931e8d7155e46f56)
+        ;
+
+        
+    
+    
+                marker_446b420a11fac69988759ba0f20e2a6f.setIcon(icon_035f9b23134376849f99079a8d45726d);
+            
+    
+            var marker_b74394c675e458654d56aa84ea1693f9 = L.marker(
+                [6.99, -5.75],
+                {
+}
+            ).addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+            var icon_6c0aab0816b8b4c915b6db3d09462148 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "book",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0da824cf999a2eb83333cc732eaa809f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6fc28226bff77a1e2802301766aa134 = $(`<div id="html_a6fc28226bff77a1e2802301766aa134" style="width: 100.0%; height: 100.0%;">     <b>Baccalauréat Série D</b><br>     Lycée Moderne 2 de Bouaflé<br>     2016 - 2017     </div>`)[0];
+                popup_0da824cf999a2eb83333cc732eaa809f.setContent(html_a6fc28226bff77a1e2802301766aa134);
+            
+        
+
+        marker_b74394c675e458654d56aa84ea1693f9.bindPopup(popup_0da824cf999a2eb83333cc732eaa809f)
+        ;
+
+        
+    
+    
+                marker_b74394c675e458654d56aa84ea1693f9.setIcon(icon_6c0aab0816b8b4c915b6db3d09462148);
+            
+    
+            tile_layer_66a65b3215a2c193a4978d92637673ee.addTo(map_0fdf21e87005ef69fa7fdfeb7ce9e56d);
+        
+    
+                marker_0d7ff227c589ef49f4f9b0b381bdc432.setIcon(icon_fcc05d1e36c1efdaf7d9c309f6050188);
+            
+    
+                marker_1742db828dbcbabb05cf25d1e7aa72f0.setIcon(icon_bcf5df5727512317bee191016e90f2f6);
+            
+    
+                marker_52183023c5b907e24d503b5c50df105d.setIcon(icon_8580fc7ed114c25faf35e4680bfa91a1);
+            
+    
+                marker_127cabdbc3254cd91073ba424248e7d2.setIcon(icon_b39e7764e5f56fd5921f8876490e9a6e);
+            
+    
+                marker_446b420a11fac69988759ba0f20e2a6f.setIcon(icon_035f9b23134376849f99079a8d45726d);
+            
+    
+                marker_b74394c675e458654d56aa84ea1693f9.setIcon(icon_6c0aab0816b8b4c915b6db3d09462148);
+            
+</script>
+</html>
